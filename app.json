@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "acompanhaAi",
+    "slug": "acompanha-ai",
+    "scheme": "acompanhaai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.acompanhaai.app",
+      "softwareKeyboardLayoutMode": "resize",
+      "usesCleartextTraffic": true
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O acompanhaAi usa a câmera para ler o código de barras dos produtos.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
+        }
+      ],
+      "expo-status-bar"
+    ]
+  }
+}
